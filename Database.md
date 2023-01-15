@@ -39,6 +39,7 @@ DELETE `/api/database/<id>/<key>` will delete the key from the database.
 # POST
 _It is recommended to use [PUT](#put) instead, because if the key already exists this request will result in a `409 Conflict` error._
 Create a new resource using the data defined in the body payload.
-PUT `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
+POST `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
+POST `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
 
 ***
