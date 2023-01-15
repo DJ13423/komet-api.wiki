@@ -6,19 +6,19 @@ Base Path: `/api/database/<id>/[key]`
 
 `key`: a string that is used to read and write to values in the database.
 
-All requests must include the authorization header providing the token.
+***
+
+All requests must include the authorization header providing the token:
 
 ```json
-{
-  "authorization": "<token>"
-}
+{ "authorization": "<token>" }
 ```
 
 ***
 
 # GET
 
-Read a resource and returns a response containing the information you requested.
+Read a resource and returns a response containing the information you requested. If the resource doesn't exist, the request will result in a `404 Not Found` error.
 
 GET `/api/database` will return an array of all databases the token has read access too.
 
@@ -38,7 +38,7 @@ PUT `/api/database/<id>/<key>` will update the key with the body payload or crea
 
 # DELETE
 
-Delete the resource.
+Delete the resource. If the resource doesn't exist, the request will result in a `404 Not Found` error.
 
 DELETE `/api/database/<id>` will delete the database.
 
@@ -48,9 +48,9 @@ DELETE `/api/database/<id>/<key>` will delete the key from the database.
 
 # POST
 
-_It is recommended to use [PUT](#put) for key creation, because if the key already exists this request will result in a `409 Conflict` error._
+Create a new resource using the data defined in the body payload. If the resource already exists, the request will result in a `409 Conflict` error.
 
-Create a new resource using the data defined in the body payload.
+**Note: It is recommended to use [PUT](#put) for key creation, because if the key already exists the request will result in a `409 Conflict` error.**
 
 POST `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
 
