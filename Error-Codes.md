@@ -1,3 +1,15 @@
+# Common Error Codes
+
+`401 Unauthorized`: You did not provide the `token` header or your token is invalid.
+
+`402 Forbidden`: You are trying to access a resource that your token doesn't have permission to read/write to.
+
+`404 Not Found`: You are trying to read from a resource that doesn't exist.
+
+`409 Conflict`: There is a conflict with the data you are sending to the server and the current data on the server. This can happen when you try to make a post request to create a resource that already exists.
+
+***
+
 Error code: 401
 This error code is related to authorization credentials. It will usually appear when the user does not have authorization to enter the page. Luckily, this is something that can be tackled by the user in a few easy steps – sometimes it’s just the cache that needs to be cleared from a browser, and then a trusty old refresh of the chosen page.
 
@@ -38,7 +50,7 @@ The timeout error occurs when the server is taking longer than the required peri
 
 ***
 
-Error code: 509 Conflict
+Error code: 409 Conflict
 The request could not be completed due to a conflict with the current state of the resource. This code is only allowed in situations where it is expected that the user might be able to resolve the conflict and resubmit the request. The response body SHOULD include enough information for the user to recognize the source of the conflict. Ideally, the response entity would include enough information for the user or user agent to fix the problem; however, that might not be possible and is not required.
 
 Conflicts are most likely to occur in response to a PUT request. For example, if versioning were being used and the entity being PUT included changes to a resource which conflict with those made by an earlier (third-party) request, the server might use the 409 response to indicate that it can't complete the request. In this case, the response entity would likely contain a list of the differences between the two versions in a format defined by the response Content-Type.
