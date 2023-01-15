@@ -1,4 +1,4 @@
-Path: /api/database/
+Path: /api/database/<id>[/key/<key>]
 
 All requests must include the authorization header providing the token.
 
