@@ -35,3 +35,10 @@ If your website is currently offline the users trying to access the server will 
 
 Error code: 504
 The timeout error occurs when the server is taking longer than the required period for a response. This error message is generated in this case and it could be an indicator that there is an issue with the server or simply a one-off issue that caused the response time to take longer than usual.
+
+***
+
+Error code: 509 Conflict
+The request could not be completed due to a conflict with the current state of the resource. This code is only allowed in situations where it is expected that the user might be able to resolve the conflict and resubmit the request. The response body SHOULD include enough information for the user to recognize the source of the conflict. Ideally, the response entity would include enough information for the user or user agent to fix the problem; however, that might not be possible and is not required.
+
+Conflicts are most likely to occur in response to a PUT request. For example, if versioning were being used and the entity being PUT included changes to a resource which conflict with those made by an earlier (third-party) request, the server might use the 409 response to indicate that it can't complete the request. In this case, the response entity would likely contain a list of the differences between the two versions in a format defined by the response Content-Type.
