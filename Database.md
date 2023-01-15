@@ -1,15 +1,11 @@
 **Note that a key name cannot start with the "_" character, as that is registered for special values.**
 
-Base Path: '/api/database/<id>/[key]'
+Base Path: `/api/database/<id>/[key]`
 
 `id`: a 5-digit number that represents a database.
 `key`: a string that is used to read and write to values in the database.
 
 All requests must include the authorization header providing the token.
-
-`id`: a 5-digit number that represents a database.
-`key`: a string that is used to read and write to values in the database.
-
 
 ```json
 {
@@ -41,7 +37,7 @@ DELETE `/api/database/<id>/<key>` will delete the key from the database.
 ***
 
 # POST
-_It is recommended to use [PUT](#PUT) instead, because if the key already exists this request will result in a `409 Conflict` error._
+_It is recommended to use [PUT](#put) instead, because if the key already exists this request will result in a `409 Conflict` error._
 Create a new resource using the data defined in the body payload.
 PUT `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
 
