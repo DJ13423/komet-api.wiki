@@ -10,7 +10,7 @@
 
 ***
 
-# 401
+# 401 Unauthorized
 This error code is related to authorization credentials. It will usually appear when the user does not have authorization to enter the page. Luckily, this is something that can be tackled by the user in a few easy steps – sometimes it’s just the cache that needs to be cleared from a browser, and then a trusty old refresh of the chosen page.
 
 ***
@@ -20,7 +20,7 @@ A 403 error code is another code that relates to permission. This message will u
 
 ***
 
-# 404
+# 404 Not Found
 The most famous and well-known error code of them all – the 404. This is a response from the server informing the user that it cannot find the page they are looking for. It’s an indicator of the page not working properly and needs to be fixed. For a website owner, the silver lining to this page is that it’s a great opportunity to make the message into something fun and engaging that could potentially go viral!
 
 ***
