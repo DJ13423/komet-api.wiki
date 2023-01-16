@@ -1,10 +1,12 @@
 Access permissions for a token.
 
-Database Path: /api/permissions/database/<id>/key/[key]
-Broadcast Path: /api/permissions/broadcast/<id>/
+Database Base Path: `/api/permissions/database/<id>/key/[key]`
+
+Broadcast Base Path: `/api/permissions/broadcast/<id>`
+
+***
 
 All requests must include the authorization header providing the token.
-
 
 ```json
 {
@@ -14,9 +16,22 @@ All requests must include the authorization header providing the token.
 
 ***
 
+Data is formatted like this.
+
+```json
+{
+  "read": true
+  "write": true
+}
+```
+
+***
+
 
 # GET
 Read a resource and returns a response containing the information you requested.
+
+GET `/api/permissions/database/<id>/key/<key>`
 
 ***
 
