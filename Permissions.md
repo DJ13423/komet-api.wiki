@@ -42,8 +42,11 @@ Data is formatted like this.
 Read a resource and returns a response containing the information you requested.
 
 GET `/api/permissions/database/<id>/key/<key>`
+
 GET `/api/permissions/database/<id>`
+
 GET `/api/permissions/database/new`
+
 GET `/api/permissions/database`
 
 ***
@@ -52,8 +55,11 @@ GET `/api/permissions/database`
 Create a new resource using the data defined in the body payload.
 
 POST `/api/permissions/database/<id>/key/<key>`
+
 POST `/api/permissions/database/<id>`
+
 POST `/api/permissions/database/new`
+
 POST `/api/permissions/database`
 
 ***
@@ -62,7 +68,9 @@ POST `/api/permissions/database`
 Update the resource with data that is passed in the body payload. If there is no resource that matches the request, it will create a new resource.
 
 PUT `/api/permissions/database/<id>/key/<key>`
+
 PUT `/api/permissions/database/<id>`
+
 PUT `/api/permissions/database`
 
 ***
@@ -71,8 +79,11 @@ PUT `/api/permissions/database`
 Delete the resource.
 
 DELETE `/api/permissions/database/<id>/key/<key>`
+
 DELETE `/api/permissions/database/<id>`
+
 DELETE `/api/permissions/database/new`
+
 DELETE `/api/permissions/database`
 
 ***
@@ -81,8 +92,11 @@ DELETE `/api/permissions/database`
 Modify only the part of the resource that is passed in the body payload.
 
 PATCH `/api/permissions/database/<id>/key/<key>`
+
 PATCH `/api/permissions/database/<id>`
+
 PATCH `/api/permissions/database/new`
+
 PATCH `/api/permissions/database`
 
 ***
