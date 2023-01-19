@@ -1,6 +1,6 @@
 Base Path: `/api/broadcast/`
 
-All requests must include the authorization header providing the token.
+All requests must include the `authorization` header providing the token.
 
 
 ```json
