@@ -18,7 +18,7 @@ All requests must include the `authorization` header providing the token.
 
 ***
 
-All requests must include the `tokenToCheck` query in the URL.
+All requests must include the `tokenToCheck` query in the URL providing the token that is being checked.
 
 ```
 https://example.com/api/permissions/database/new?tokenToCheck=<token>
@@ -26,7 +26,7 @@ https://example.com/api/permissions/database/new?tokenToCheck=<token>
 
 ***
 
-Data is formatted like this.
+A `PermissionData` object is formatted like this.
 
 ```json
 {
@@ -41,13 +41,13 @@ Data is formatted like this.
 # GET
 Read a resource and returns a response containing the information you requested.
 
-GET `/api/permissions/database/<id>/key/<key>`
+GET `/api/permissions/database/<id>/key/<key>` returns a PermissionData that represents the tokens permission for this key
 
-GET `/api/permissions/database/<id>`
+GET `/api/permissions/database/<id>` returns a PermissionData object that represents the tokens permission for full access to the specified database.
 
-GET `/api/permissions/database/new`
+GET `/api/permissions/database/new` returns a PermissionData object that represents the tokens permission to create a new database. Read will always be false.
 
-GET `/api/permissions/database`
+GET `/api/permissions/database` returns a JSON object containing all permissions the token has in all databases.
 
 ***
 
