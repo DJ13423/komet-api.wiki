@@ -8,7 +8,7 @@ Base Path: `/api/database/<id>/[key]`
 
 ***
 
-All requests must include the authorization header providing the token:
+All requests must include the `authorization` header providing the token:
 
 ```json
 { "authorization": "<token>" }
