@@ -41,13 +41,13 @@ A `PermissionData` object is formatted like this.
 # GET
 Read a resource and returns a response containing the information you requested.
 
-GET `/api/permissions/database/<id>/key/<key>` returns a PermissionData that represents the tokens permission for this key
+GET `/api/permissions/database/<id>/key/<key>` returns a PermissionData object that represents the tokens permission for this key
 
 GET `/api/permissions/database/<id>` returns a PermissionData object that represents the tokens permission for full access to the specified database.
 
 GET `/api/permissions/database/new` returns a PermissionData object that represents the tokens permission to create a new database. Read will always be false.
 
-GET `/api/permissions/database` returns a JSON object containing all permissions the token has in all databases.
+GET `/api/permissions/broadcast/<id>` returns a PermissionData object that represents the tokens permission for broadcasting to the specified room.
 
 ***
 
