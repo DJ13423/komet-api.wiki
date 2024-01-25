@@ -32,18 +32,3 @@ DELETE `/api/v1/database/<id>` will delete the database.
 
 DELETE `/api/database/<id>/<key>` will delete the key from the database.
 
-***
-
-# POST
-
-Create a new resource using the data defined in the body payload. If the resource already exists, the request will result in a `409 Conflict` error.
-
-**Note: It is recommended to use [PUT](#put) for key creation, because if the key already exists the request will result in a `409 Conflict` error.**
-
-POST `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
-
-POST `/api/database/<id>/<key>` will create a new key with the value being the data provided in the body payload.
-
-POST `/api/database/new` will create a new database and return the id.
-
-***
