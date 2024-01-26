@@ -1,8 +1,6 @@
-**Note that a key name cannot start with the "_" (underscore) character, as that is reserved for special values.**
+Base Path: `/api/v1/database/<databaseID>/<key>`
 
-Base Path: `/api/v1/database/<id>/[key]`
-
-`id`: a 5-digit number that represents a database.
+`databaseID`: the ID of the database
 
 `key`: a string that is used to read and write to values in the database.
 
@@ -10,7 +8,7 @@ Base Path: `/api/v1/database/<id>/[key]`
 
 Read a resource and returns a response containing the information you requested. If the resource doesn't exist, the request will result in a `404 Not Found` error.
 
-GET `/api/v1/database/<id>` will return an array of all keys in the database. (You must have master database read permission)
+GET `/api/v1/database/<id>` will return an array of all keys in the database.
 
 GET `/api/v1/database/<id>/<key>` will return the value of the key.
 
@@ -28,7 +26,5 @@ PUT `/api/v1/database/<id>/<key>` will update the key with the body payload or c
 
 Delete the resource. If the resource doesn't exist, the request will result in a `404 Not Found` error.
 
-DELETE `/api/v1/database/<id>` will delete the database.
-
-DELETE `/api/database/<id>/<key>` will delete the key from the database.
+DELETE `/api/v1/database/<id>/<key>` will delete the key from the database.
 
