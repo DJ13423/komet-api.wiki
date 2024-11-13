@@ -1,30 +1,39 @@
-Base Path: `/api/v1/database/<databaseID>/<key>`
+# Database API
 
-`databaseID`: the ID of the database
+The standard database provides key-value storage with full read, write, and delete capabilities.
 
-`key`: a string that is used to read and write to values in the database.
+## Endpoints
 
-# GET
+Base Path: `/api/v1/database/<databaseID>`
 
-Read a resource and returns a response containing the information you requested. If the resource doesn't exist, the request will result in a `404 Not Found` error.
+### GET `/<databaseID>`
 
-GET `/api/v1/database/<id>` will return an array of all keys in the database.
+Returns all keys in the database.
 
-GET `/api/v1/database/<id>/<key>` will return the value of the key.
+**Response**: Array of strings (keys)
 
-***
+### GET `/<databaseID>/<key>`
 
-# PUT
+Retrieves the value for a specific key.
 
-Update the resource with data that is passed in the body payload. If there is no resource that matches the request, it will create a new resource.
+**Response**: 
+- 200: Value as string
+- 404: Key not found
 
-PUT `/api/v1/database/<id>/<key>` will update the key with the body payload or create a new key if the key doesn't already exist.
+### PUT `/<databaseID>/<key>`
 
-***
+Creates or updates a key-value pair.
 
-# DELETE
+**Request Body**: Value to store (string)
+**Response**: 200 on success
 
-Delete the resource. If the resource doesn't exist, the request will result in a `404 Not Found` error.
+### DELETE `/<databaseID>/<key>`
 
-DELETE `/api/v1/database/<id>/<key>` will delete the key from the database.
+Deletes a key-value pair.
+
+**Response**:
+- 200: Successfully deleted
+- 404: Key not found
+
+## JavaScript Example
 
